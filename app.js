@@ -10,7 +10,7 @@ const verifyToken = process.env.VERIFY_TOKEN || ''; // for GET verification
 const FSOAR_WEBHOOK_URL =
   process.env.FSOAR_WEBHOOK_URL ||
   'https://ativ4jeppvogma5u4x7.eu-central-1.fortisoar.forticloud.com:443/api/triggers/1/whatsapp';
-const FSOAR_TOKEN = process.env.FSOAR_TOKEN || "684d48b4ff8e08177090bbd745a90156e284ab4534d575e5ea204f89d31210f2";
+const FSOAR_TOKEN = process.env.FSOAR_TOKEN || "176eac99a4d01c9512388ef18814f81a7d7a57833414afc6e6b5b5ab875338be";
 const FSOAR_TIMEOUT_MS = Number(process.env.FSOAR_TIMEOUT_MS || 5000);
 const FSOAR_MAX_RETRIES = Number(process.env.FSOAR_MAX_RETRIES || 3);
 
